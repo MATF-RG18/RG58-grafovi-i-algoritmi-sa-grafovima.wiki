@@ -6,7 +6,7 @@ Kreiran je prozor, registracija callback f-ja(on_keyboard,on_reshape,on_display,
                                              PLAN ZA NAREDNU NEDELJU:
 Iscrtavanje cvorova na ekranu(kordinate se unose u terminalu) i doradjivanje nekih sitnic, postavljanje perspektive...
                                                
-                                                        SLIKA:
+ SLIKA:
 
 ![](https://github.com/MATF-RG18/RG58-grafovi-i-algoritmi-sa-grafovima/blob/master/screenshots/Screenshot%20from%202018-11-11%2016-13-12.png)
 
