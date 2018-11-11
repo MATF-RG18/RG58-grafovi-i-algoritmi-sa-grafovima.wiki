@@ -1,5 +1,6 @@
 1.Nedelja:
-                                                   URADJENO:    
+
+                                                     URADJENO:
 Kreiran je prozor, registracija callback f-ja(on_keyboard,on_reshape,on_display,on_timer), primitivno iscrtavanje xyz ravni , postavljen frustum i tacka iz koje se gleda i na komande w,a,s,d pomeranje tacke iz koje se gleda.
 
                                              PLAN ZA NAREDNU NEDELJU:
